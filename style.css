@@ -1,0 +1,471 @@
+/* ============================================================================
+   PCIBex Token Allocation Experiment - Custom Stylesheet
+   ============================================================================
+   This stylesheet provides custom styling for the conditional perfection
+   experiment. You can customize colors, fonts, spacing, and more by editing
+   the values below.
+   ============================================================================ */
+
+/* ----------------------------------------------------------------------------
+   GLOBAL STYLES
+   ---------------------------------------------------------------------------- */
+
+/* Body: Overall page styling */
+body {
+  font-family: 'Arial', 'Helvetica', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Main container for centered content */
+.main-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ----------------------------------------------------------------------------
+   TYPOGRAPHY
+   ---------------------------------------------------------------------------- */
+
+/* Headings */
+h1, h2, h3 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 32px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+/* Lists */
+ul, ol {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/* ----------------------------------------------------------------------------
+   BUTTONS
+   ---------------------------------------------------------------------------- */
+
+/* Primary button style (Next, Continue, etc.) */
+.PennController-button,
+button {
+  background-color: #4CAF50; /* Green - change this to customize button color */
+  color: white;
+  font-size: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
+}
+
+/* Button hover effect */
+.PennController-button:hover,
+button:hover {
+  background-color: #45a049; /* Darker green on hover */
+}
+
+/* Button active/pressed state */
+.PennController-button:active,
+button:active {
+  background-color: #3d8b40;
+  transform: translateY(1px);
+}
+
+/* ----------------------------------------------------------------------------
+   TOKEN ALLOCATION INTERFACE
+   ---------------------------------------------------------------------------- */
+
+/* Container for token allocation elements */
+.token-container {
+  background-color: #f9f9f9;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+/* Token button styling (+ and − buttons) */
+.token-button {
+  font-size: 24px;
+  padding: 8px 16px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: bold;
+}
+
+/* Plus button (add token) */
+.token-button.plus {
+  background-color: #4CAF50; /* Green */
+  color: white;
+}
+
+.token-button.plus:hover {
+  background-color: #45a049;
+}
+
+/* Minus button (remove token) */
+.token-button.minus {
+  background-color: #f44336; /* Red */
+  color: white;
+}
+
+.token-button.minus:hover {
+  background-color: #da190b;
+}
+
+/* Token count display */
+.token-count {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 0 15px;
+  display: inline-block;
+  min-width: 30px;
+  text-align: center;
+}
+
+/* Token allocation row (contains option label + buttons + count) */
+.token-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: white;
+  border-radius: 5px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Option label (A or B) */
+.option-label {
+  font-size: 18px;
+  font-weight: normal;
+  color: #333;
+  flex: 1;
+  margin-right: 20px;
+}
+
+/* Token controls wrapper (buttons + count) */
+.token-controls {
+  display: flex;
+  align-items: center;
+}
+
+/* Remaining tokens display */
+.remaining-tokens {
+  font-size: 18px;
+  color: #666;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Error message styling */
+.error-message {
+  color: #f44336; /* Red */
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Success message (all tokens allocated) */
+.success-message {
+  color: #4CAF50; /* Green */
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* ----------------------------------------------------------------------------
+   TRIAL CONTENT DISPLAY
+   ---------------------------------------------------------------------------- */
+
+/* Container for trial content (QUD, speech act, etc.) */
+.trial-content {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50; /* Green accent bar */
+}
+
+/* Question Under Discussion (QUD) styling */
+.qud-text {
+  font-size: 22px;
+  color: #2c3e50;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+/* Speech act text (who said what) */
+.speech-act-text {
+  font-size: 20px;
+  color: #34495e;
+  font-style: italic;
+  margin: 15px 0;
+}
+
+/* Conditional statement styling */
+.conditional-text {
+  font-size: 20px;
+  color: #2c3e50;
+  font-weight: normal;
+  margin: 15px 0;
+}
+
+/* Outcome text styling */
+.outcome-text {
+  font-size: 20px;
+  color: #2c3e50;
+  font-weight: bold;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: #fff9e6; /* Light yellow background for emphasis */
+  border-left: 4px solid #ffc107; /* Amber accent */
+}
+
+/* Token allocation instruction */
+.token-instruction {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 20px 0 10px 0;
+  text-align: center;
+}
+
+/* ----------------------------------------------------------------------------
+   INSTRUCTION SCREENS
+   ---------------------------------------------------------------------------- */
+
+/* Instruction page container */
+.instruction-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Instruction text */
+.instruction-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* Example box in instructions */
+.example-box {
+  background-color: #f5f5f5;
+  padding: 15px;
+  margin: 15px 0;
+  border-left: 4px solid #4CAF50;
+  border-radius: 4px;
+}
+
+/* ----------------------------------------------------------------------------
+   CONSENT FORM
+   ---------------------------------------------------------------------------- */
+
+/* Consent form container */
+.consent-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Consent text */
+.consent-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* Consent checkbox */
+.consent-checkbox {
+  margin: 20px 0;
+}
+
+/* ----------------------------------------------------------------------------
+   ATTENTION CHECKS
+   ---------------------------------------------------------------------------- */
+
+/* Attention check container */
+.attention-check {
+  background-color: #fff3cd; /* Light yellow warning background */
+  border: 2px solid #ffc107; /* Amber border */
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+/* Attention check text */
+.attention-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #856404; /* Dark yellow text */
+  text-align: center;
+}
+
+/* ----------------------------------------------------------------------------
+   PROGRESS AND FEEDBACK
+   ---------------------------------------------------------------------------- */
+
+/* Progress bar (if used) */
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #4CAF50;
+  transition: width 0.3s ease;
+}
+
+/* Trial number display */
+.trial-number {
+  font-size: 14px;
+  color: #666;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+/* ----------------------------------------------------------------------------
+   RESPONSIVE DESIGN
+   ---------------------------------------------------------------------------- */
+
+/* Adjustments for smaller screens */
+@media screen and (max-width: 768px) {
+  .main-container,
+  .instruction-page,
+  .consent-container {
+    padding: 15px;
+  }
+
+  .option-label {
+    font-size: 16px;
+  }
+
+  .token-button {
+    font-size: 20px;
+    padding: 6px 12px;
+  }
+
+  .token-count {
+    font-size: 20px;
+  }
+
+  /* Warning message for mobile devices */
+  .mobile-warning {
+    background-color: #f44336;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+  }
+}
+
+/* ----------------------------------------------------------------------------
+   MISCELLANEOUS
+   ---------------------------------------------------------------------------- */
+
+/* Center-aligned content */
+.center-text {
+  text-align: center;
+}
+
+/* Bold text */
+.bold {
+  font-weight: bold;
+}
+
+/* Italic text */
+.italic {
+  font-style: italic;
+}
+
+/* Spacer for vertical spacing */
+.spacer {
+  height: 20px;
+}
+
+/* Divider line */
+.divider {
+  border: 0;
+  height: 1px;
+  background-color: #e0e0e0;
+  margin: 30px 0;
+}
+
+/* ----------------------------------------------------------------------------
+   CUSTOMIZATION GUIDE
+   ---------------------------------------------------------------------------- */
+
+/*
+   TO CUSTOMIZE THIS STYLESHEET:
+
+   1. COLORS:
+      - Primary button color: Change #4CAF50 to your preferred color
+      - Text color: Change #333 in body selector
+      - Background: Change #f5f5f5 in body selector
+      - Accent colors: Update border-left colors in .trial-content, etc.
+
+   2. FONTS:
+      - Change font-family in body selector
+      - Popular alternatives: 'Georgia', 'Times New Roman', 'Verdana', 'Trebuchet MS'
+      - For Google Fonts, add <link> tag in HTML and update font-family
+
+   3. SPACING:
+      - Adjust padding values to increase/decrease internal spacing
+      - Adjust margin values to increase/decrease spacing between elements
+
+   4. BUTTON SIZES:
+      - Modify font-size, padding in .PennController-button selector
+
+   5. TOKEN INTERFACE:
+      - Adjust .token-button font-size and padding for larger/smaller buttons
+      - Modify .token-count font-size for display size
+      - Change button colors by updating background-color in .plus and .minus
+
+   6. LAYOUT WIDTH:
+      - Change max-width in .main-container for wider/narrower content area
+*/
